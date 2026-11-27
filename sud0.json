@@ -1,0 +1,55 @@
+{
+  "id": "sud0-vi",
+  "name": "Sud0-VI",
+  "repo": "imsud0/Sud0-VI",
+  "branch": "main",
+  "tier": "tracked",
+  "gpu": [
+    "AMD",
+    "NVIDIA"
+  ],
+  "approach": "Compatibility layer (Launcher + Build Suite)",
+  "target": "GTA VI only",
+  "summary": "Unified Windows Desktop GUI and CLI launcher and build suite (Sud0.bat / Sud0.ps1) built around the VIctory-7900XTX Xbox Series compatibility engine, with automated system checks, shader pre-translation, and keyboard XInput stand-in controls.",
+  "highlights": [
+    "Unified Windows Desktop GUI (Sud0.bat) and PowerShell CLI (Sud0.ps1) for config, system checks, engine builds, shader pre-translation, and launching",
+    "Bundles the VIctory-7900XTX runtime with full upstream credits (VIctory, victory-fork, DexNom, Belobug) under GPL-3.0-or-later",
+    "Built-in keyboard stand-in controls for XInput and isolated local cache/saves under %LOCALAPPDATA%\\Sud0\\",
+    "No game files, keys, or prebuilt binaries included; builds cleanly from source via Rust and MSVC"
+  ],
+  "blockers": [
+    "High memory footprint inherited from VIctory-7900XTX: 64 GB RAM recommended (40-46 GB measured in-world)",
+    "Requires Direct3D 12 GPU with Shader Model 6.6, Mesh Shaders, and AVX2 CPU",
+    "Must be compiled locally using Rust and Visual Studio 2022 C++ Build Tools; not yet independently verified by PortWatch"
+  ],
+  "provenOn": null,
+  "gta": {
+    "loads": 1,
+    "boots": 1,
+    "menu": 1,
+    "world": 1,
+    "playable": 1,
+    "story": 0.5,
+    "render": 0.7,
+    "fps": 16,
+    "stability": 0.9
+  },
+  "basedOn": [
+    "avatarmanz",
+    "leonida",
+  ],
+  "verification": "self-reported",
+  "stats": {
+    "stars": 0,
+    "forks": 0,
+    "openIssues": 0,
+    "createdAt": "2026-11-27T00:00:00Z",
+    "pushedAt": "2026-11-27T20:39:00Z",
+    "archived": false,
+    "missing": false,
+    "commits7d": 1
+  },
+  "assessedAt": "2026-11-27",
+  "assessedBy": "manual",
+  "claims": []
+}
