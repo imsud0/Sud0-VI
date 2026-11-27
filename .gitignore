@@ -1,0 +1,30 @@
+# Sud0 local config & build artifacts (never commit game files or derived data)
+/config.toml
+/engine/victory.toml
+/engine/target/
+/engine/tests/fixtures/*/target/
+/cache/
+/data/
+/local-data/
+/game/
+/games/
+
+# Binaries & packages
+*.exe
+*.dll
+*.pdb
+*.lib
+*.rpf
+*.xvd
+*.xvc
+*.msixvc
+*.zip
+*.7z
+*.log
+*.dmp
+
+# OS / IDE noise
+.vs/
+.idea/
+Thumbs.db
+.DS_Store

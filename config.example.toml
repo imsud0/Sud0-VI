@@ -1,0 +1,7 @@
+# Copy to config.toml (git-ignored) or use Sud0's GUI "Save Config" button.
+# Paths must remain outside engine/ (see engine/docs/asset-policy.md).
+[paths]
+game_dir = 'C:\Path\To\Your\Xbox\Package'
+# cache_dir = 'C:\Sud0Data\cache'
+# data_dir = 'C:\Sud0Data\data'
+test_titles = []
